@@ -323,3 +323,33 @@ main section p {
     object-fit: cover;
     display: block;
 }
+
+.event-gif {
+    width: 100%;
+    height: auto;
+    margin-top: 12px;
+    border-radius: 10px;
+}
+
+/* SECTION TYPOGRAPHY */
+
+/* ABOUT US */
+#about h2 {
+    font-family: Arial Black, sans-serif;
+}
+
+/* ACTIVITIES */
+#activities h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+/* SCHEDULE */
+#schedule h2 {
+    font-family: Trebuchet MS, sans-serif;
+}
+
+/* COMMUNITY */
+#community h2 {
+    font-family: Impact, sans-serif;
+}
